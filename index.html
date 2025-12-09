@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login • Stanley Glen Barrientos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+<!-- Auth card with three tabs: Login / Sign Up / Forgot -->
+<main class="auth-card">
+<div class="tabs">
+<button class="tab-btn active" data-target="login">Login</button>
+<button class="tab-btn" data-target="signup">Sign Up</button>
+<button class="tab-btn" data-target="forgot">Forgot Password</button>
+</div>
+<!-- Forms container -->
+<section class="form-wrap">
+<form id="login" class="form active">
+<h1 class="title">Login</h1>
+<div class="field"><input id="login-username" type="text" placeholder="Username" autocomplete="username"></div>
+<div class="field"><input id="login-password" type="password" placeholder="Password" autocomplete="current-password"></div>
+<button type="submit" class="btn primary">Login</button>
+</form>
+<form id="signup" class="form">
+<h1 class="title">Create Account</h1>
+<div class="field"><input id="signup-username" type="text" placeholder="Username" autocomplete="username"></div>
+<div class="field"><input id="signup-password" type="password" placeholder="Password" autocomplete="new-password"></div>
+<button type="submit" class="btn primary">Sign Up</button>
+</form>
+<form id="forgot" class="form">
+<h1 class="title">Reset Password</h1>
+<div class="field"><input id="forgot-username" type="text" placeholder="Username" autocomplete="username"></div>
+<div class="field"><input id="forgot-password" type="password" placeholder="New Password" autocomplete="new-password"></div>
+<button type="submit" class="btn primary">Reset</button>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
